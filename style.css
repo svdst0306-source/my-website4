@@ -1,0 +1,42 @@
+*{box-sizing:border-box}
+:root{--bg:#0d0c15;--card:#191824;--field:#232231;--text:#f1eff7;--muted:#858397;--pink:#e63e9e;--purple:#c52fc9}
+body{margin:0;min-height:100vh;background:var(--bg);color:var(--text);font-family:Inter,Arial,sans-serif;overflow-x:hidden;transition:background .35s}
+.topbar{height:64px;display:flex;align-items:center;justify-content:space-between;padding:0 42px}
+.brand{font-size:26px;font-weight:900;letter-spacing:1px;color:#e7e5ed}.brand span{color:#df3b91}
+.theme-toggle{border:1px solid #242331;background:#171621;color:#aaa8b9;border-radius:30px;padding:12px 19px;font-size:14px;cursor:pointer}
+.sun{color:#f3cb51;margin-right:7px}
+.layout{max-width:1250px;margin:0 auto;min-height:calc(100vh - 64px);display:grid;grid-template-columns:1fr 1.05fr;gap:55px;align-items:center;padding:30px 0 0}
+.lamp-side{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:700px;position:relative}
+.lamp-stage{width:310px;height:450px;position:relative;display:flex;align-items:center;justify-content:center;cursor:pointer}
+.lamp{position:relative;width:300px;height:430px;z-index:1;filter:drop-shadow(0 8px 18px #0008)}
+.lamp-glow{position:absolute;width:280px;height:250px;top:55px;left:15px;border-radius:50%;background:#f4c65b;filter:blur(75px);opacity:0;transition:opacity .4s}
+.lamp-side.on .lamp-glow{opacity:.24}
+.lamp-side.on .lamp{filter:drop-shadow(0 0 20px #ffc85b66)}
+.lamp-button{margin-top:28px;border:1px solid #d83c91;color:#d8d5e2;background:#171622;border-radius:30px;padding:15px 28px;font-size:15px;cursor:pointer;box-shadow:0 0 0 1px #d83c9130 inset;transition:.2s}
+.lamp-button:hover{background:#252130;transform:translateY(-2px)}
+.lamp-hint{font-size:14px;color:#777588;margin-top:18px}
+.login-card{width:100%;max-width:595px;min-height:720px;align-self:center;background:linear-gradient(145deg,#191823,#1b1a29);border:1px solid #242331;border-radius:30px 30px 0 0;box-shadow:0 20px 70px #0003;overflow:hidden;margin-top:42px}
+.window-dots{display:flex;gap:8px;padding:24px 25px}
+.window-dots i{width:13px;height:13px;border-radius:50%;background:#e34b9e}.window-dots i:nth-child(2){background:#8b5bd7}.window-dots i:nth-child(3){background:#48a8c8}
+.card-content{padding:40px 42px}
+.eyebrow{font-size:13px;letter-spacing:3px;font-weight:900;color:#db3e94;margin-bottom:17px}
+h1{font-size:46px;line-height:1;margin:0 0 18px;font-weight:800;letter-spacing:-1px}
+.subtitle{color:#858397;font-size:15px;margin:0 0 38px}
+label{display:block;font-size:14px;font-weight:700;margin:0 0 10px}
+input{width:100%;height:58px;border-radius:15px;border:1px solid #302e40;background:#242333;color:#f5f2fa;padding:0 18px;font-size:15px;outline:none;margin-bottom:22px;box-shadow:inset 0 2px 5px #0001}
+input::placeholder{color:#777588}
+input:focus{border-color:#d73e9d;box-shadow:0 0 0 3px #d73e9d20}
+.submit{height:56px;width:100%;border:0;border-radius:14px;color:white;font-size:16px;font-weight:800;background:linear-gradient(100deg,#ec409d,#c735d0);cursor:pointer;margin-top:6px;box-shadow:0 5px 18px #c735d033;transition:filter .2s,transform .2s}
+.submit:hover{filter:brightness(1.1);transform:translateY(-1px)}
+.success{min-height:20px;text-align:center;color:#d94b9c;font-size:14px;font-weight:700;margin:18px 0 28px}
+.or{display:flex;align-items:center;gap:18px;color:#a19eaf;font-size:12px;margin:0 0 28px}
+.or span{height:1px;background:#292737;flex:1}
+.socials{display:grid;grid-template-columns:repeat(3,1fr);gap:13px}
+.socials button{height:51px;border:1px solid #2c2a3b;border-radius:11px;background:transparent;color:#e5e2ed;font-size:18px;font-weight:700;cursor:pointer}
+.socials button:hover{background:#252333}
+body.light{--bg:#e9e7f0;--text:#252333}
+body.light .topbar .brand{color:#292637}
+body.light .login-card{background:#fff;border-color:#ddd9e8}
+body.light .theme-toggle{background:#fff;color:#514e60}
+@media(max-width:950px){.layout{grid-template-columns:1fr;gap:0;padding:20px 18px}.lamp-side{min-height:520px}.lamp-stage{transform:scale(.85);height:390px}.login-card{margin:0 auto 35px;min-height:0;border-radius:25px}.card-content{padding:32px 28px}.topbar{padding:0 20px}}
+@media(max-width:480px){.brand{font-size:21px}.theme-toggle{padding:10px 12px;font-size:12px}.lamp-side{min-height:450px}.lamp-stage{transform:scale(.75);height:340px}.lamp-button{margin-top:5px}.card-content{padding:28px 22px}h1{font-size:39px}}

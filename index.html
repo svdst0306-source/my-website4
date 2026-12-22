@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TEACHER.exe — Вхід</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">TEACHER<span>.exe</span></div>
+    <button class="theme-toggle" id="themeToggle"><span class="sun">●</span> Змінити тему</button>
+  </header>
+
+  <main class="layout">
+    <section class="lamp-side">
+      <div class="lamp-stage" id="lampStage">
+        <div class="lamp-glow"></div>
+        <svg class="lamp" viewBox="0 0 300 430" role="img" aria-label="Настільна лампа">
+          <defs>
+            <linearGradient id="shade" x1="0" x2="1" y1="0" y2="1">
+              <stop offset="0" stop-color="#343544"/>
+              <stop offset="1" stop-color="#151520"/>
+            </linearGradient>
+            <linearGradient id="metal" x1="0" x2="1">
+              <stop offset="0" stop-color="#777783"/>
+              <stop offset=".48" stop-color="#e1dfe9"/>
+              <stop offset="1" stop-color="#777783"/>
+            </linearGradient>
+            <linearGradient id="base" x1="0" x2="0" y1="0" y2="1">
+              <stop offset="0" stop-color="#777783"/>
+              <stop offset=".5" stop-color="#171720"/>
+              <stop offset="1" stop-color="#a4a2ad"/>
+            </linearGradient>
+          </defs>
+          <!-- shade -->
+          <path d="M105 46 Q150 5 195 46 L238 143 Q150 174 62 143 Z" fill="url(#shade)" stroke="#454452" stroke-width="3"/>
+          <path d="M108 48 Q150 25 192 48" fill="none" stroke="#555461" stroke-width="3" opacity=".55"/>
+          <path d="M62 143 Q150 177 238 143" fill="none" stroke="#ff8acb" stroke-width="12" stroke-linecap="round"/>
+          <path d="M62 141 Q150 172 238 141" fill="none" stroke="#ffd0e8" stroke-width="3" stroke-linecap="round"/>
+          <!-- arm -->
+          <path d="M153 163 L125 270" stroke="#11111b" stroke-width="22" stroke-linecap="round"/>
+          <path d="M153 163 L125 270" stroke="url(#metal)" stroke-width="13" stroke-linecap="round"/>
+          <path d="M125 270 L179 392" stroke="#11111b" stroke-width="23" stroke-linecap="round"/>
+          <path d="M125 270 L179 392" stroke="url(#metal)" stroke-width="14" stroke-linecap="round"/>
+          <!-- joints -->
+          <circle cx="125" cy="270" r="14" fill="#272631" stroke="#d5b65c" stroke-width="6"/>
+          <circle cx="179" cy="392" r="10" fill="#272631" stroke="#d5b65c" stroke-width="5"/>
+          <!-- base -->
+          <ellipse cx="150" cy="405" rx="88" ry="15" fill="url(#base)" stroke="#62616e" stroke-width="3"/>
+          <ellipse cx="150" cy="401" rx="72" ry="8" fill="#15151f" opacity=".9"/>
+        </svg>
+      </div>
+      <button class="lamp-button" id="lampButton"><span>💡</span> Увімкнути лампу</button>
+      <p class="lamp-hint">Натисни на лампу, щоб змінити освітлення</p>
+    </section>
+
+    <section class="login-card">
+      <div class="window-dots"><i></i><i></i><i></i></div>
+      <div class="card-content">
+        <div class="eyebrow">WELCOME BACK</div>
+        <h1>Привіт!</h1>
+        <p class="subtitle">Увійди у свій цифровий простір</p>
+        <form id="loginForm">
+          <label for="username">Твоє ім'я</label>
+          <input id="username" type="text" placeholder="Введи своє ім'я" autocomplete="name" required>
+          <label for="password">Пароль</label>
+          <input id="password" type="password" placeholder="Введи будь-який пароль" required>
+          <button class="submit" type="submit">Увійти в систему →</button>
+        </form>
+        <p class="success" id="success"></p>
+        <div class="or"><span></span>АБО<span></span></div>
+        <div class="socials">
+          <button type="button" aria-label="Google">G</button>
+          <button type="button" aria-label="Команда">⌘</button>
+          <button type="button" aria-label="Інше">•</button>
+        </div>
+      </div>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
